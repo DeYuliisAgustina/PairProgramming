@@ -1,0 +1,56 @@
+body {
+  background: #19123b;
+  color: #f0f0ff;
+  font-family: 'Segoe UI', sans-serif;
+  display: grid;
+  place-content: center;
+  height: 100vh;
+  padding: 1.5rem;
+}
+h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: #8a3dff;
+}
+form {
+  background: #25184a;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 16px #0007;
+  width: 320px;
+  margin-bottom: 1.5rem;
+}
+input, button {
+  width: 100%;
+  margin-top: .6rem;
+  padding: .7rem;
+  border-radius: 6px;
+  border: 0;
+  background: #3c2569;
+  color: #fff;
+}
+button {
+  background: #8a3dff;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  margin-top: 1.2rem;
+  transition: transform .1s;
+}
+button:hover { transform: scale(1.04); }
+#snackbar {
+  opacity: 0;
+  background: #28c976;
+  color: #fff;
+  padding: .7rem 1.2rem;
+  border-radius: 7px;
+  text-align: center;
+  margin-bottom: 1rem;
+  transition: opacity .3s;
+  position: absolute;
+  left: 50%; transform: translateX(-50%);
+  top: 2rem;
+  z-index: 10;
+}
+#snackbar.show { opacity: 1; }
